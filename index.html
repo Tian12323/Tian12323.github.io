@@ -5,38 +5,174 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tian Qiu — postdoctoral researcher in arithmetic geometry at Leibniz University Hannover.">
   <title>Tian Qiu | Mathematics</title>
+
   <style>
-    :root { color-scheme: light; --ink: #202a35; --muted: #596573; --accent: #205680; --line: #e0e5e9; }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: #fff; color: var(--ink); font: 16.5px/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: .075em; }
-    a:hover { color: #14324b; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .wrap { max-width: 860px; padding: 0 32px; margin: auto; }
-    header { border-bottom: 1px solid var(--line); }
-    nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 18px 0; font-size: .88rem; }
-    .brand { font-weight: 650; color: var(--ink); text-decoration: none; }
-    main { padding: 58px 0 38px; }
-    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; line-height: 1.2; }
-    h1 { font-size: clamp(2.6rem, 6vw, 3.8rem); margin: 0 0 10px; letter-spacing: -.035em; }
-    h2 { font-size: 1.65rem; margin: 0 0 18px; }
-    .position { color: var(--muted); font-size: 1.07rem; margin: 0 0 24px; }
-    p { margin: 0 0 16px; }
-    section { scroll-margin-top: 20px; }
-    main > section + section { border-top: 1px solid var(--line); margin-top: 35px; padding-top: 30px; }
-    .papers { list-style: none; padding: 0; margin: 0; }
-    .paper { display: grid; grid-template-columns: 58px minmax(0,1fr); gap: 14px; padding: 16px 0; }
-    .paper + .paper { border-top: 1px solid var(--line); }
-    .year, .authors { color: var(--muted); font-size: .9rem; }
-    .paper-title { font-weight: 600; }
-    .paper-links { font-size: .88rem; margin-top: 5px; }
-    .paper-links a + a { margin-left: 14px; }
-    .contact { font-style: normal; }
-    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .83rem; padding: 18px 0 28px; }
-    @media (max-width: 560px) { .wrap { padding: 0 22px; } main { padding: 36px 0; } nav { align-items: flex-start; flex-direction: column; } .paper { grid-template-columns: 1fr; gap: 2px; } }
+    :root {
+      color-scheme: light;
+      --ink: #202a35;
+      --muted: #596573;
+      --accent: #205680;
+      --line: #e0e5e9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 16.5px/1.75 system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: .2em;
+      text-decoration-thickness: .075em;
+    }
+
+    a:hover {
+      color: #14324b;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .wrap {
+      max-width: 860px;
+      padding: 0 32px;
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      padding: 18px 0;
+      font-size: .88rem;
+    }
+
+    .brand {
+      font-weight: 650;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    main {
+      padding: 58px 0 38px;
+    }
+
+    h1,
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(2.6rem, 6vw, 3.8rem);
+      margin: 0 0 10px;
+      letter-spacing: -.035em;
+    }
+
+    h2 {
+      font-size: 1.65rem;
+      margin: 0 0 18px;
+    }
+
+    .position {
+      color: var(--muted);
+      font-size: 1.07rem;
+      margin: 0 0 24px;
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    section {
+      scroll-margin-top: 20px;
+    }
+
+    main > section + section {
+      border-top: 1px solid var(--line);
+      margin-top: 35px;
+      padding-top: 30px;
+    }
+
+    /* Publications: one bullet per paper */
+    .papers {
+      list-style: disc outside;
+      padding-left: 24px;
+      margin: 0;
+    }
+
+    .paper {
+      padding-left: 4px;
+      margin-bottom: 24px;
+    }
+
+    .paper:last-child {
+      margin-bottom: 0;
+    }
+
+    .paper-title {
+      font-weight: 600;
+    }
+
+    .authors {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .paper-links {
+      font-size: .88rem;
+      margin-top: 5px;
+    }
+
+    .paper-links a + a {
+      margin-left: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .83rem;
+      padding: 18px 0 28px;
+    }
+
+    @media (max-width: 560px) {
+      .wrap {
+        padding: 0 22px;
+      }
+
+      main {
+        padding: 36px 0;
+      }
+
+      nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
   </style>
 </head>
+
 <body>
   <header>
     <div class="wrap">
@@ -45,51 +181,93 @@
       </nav>
     </div>
   </header>
+
   <div class="wrap">
     <main>
-      <!-- Edit your name, position and biography here. -->
+
+      <!-- Personal introduction -->
       <section id="about" aria-labelledby="name">
         <h1 id="name">Tian Qiu</h1>
-        <p class="position">Postdoctoral Researcher · Leibniz University Hannover</p>
-        <p>I am a postdoctoral researcher at <a href="https://www.uni-hannover.de/en/">Leibniz University Hannover</a>, working with Benjamin Heuer as part of the Collaborative Research Centre GAUS.</p>
-        <p>I obtained my Ph.D. in mathematics from Peking University in 2026.</p>
+
+        <p class="position">
+          Postdoctoral Researcher · Leibniz University Hannover
+        </p>
+
+        <p>
+          I am a postdoctoral researcher at
+          <a href="https://www.uni-hannover.de/en/">Leibniz University Hannover</a>,
+          working with Ben Heuer as part of the Collaborative Research
+          Centre GAUS.
+        </p>
+
+        <p>
+          I obtained my Ph.D. in mathematics from Peking University in 2026.
+          Here is my <a href="cv.pdf">CV</a>.
+        </p>
+
+        <p>
+          Email:
+          <a href="mailto:qiu@math.uni-hannover.de">qiu@math.uni-hannover.de</a>
+        </p>
       </section>
+
+      <!-- Research interests -->
       <section id="research">
         <h2>Research Interests</h2>
-        <p>My research interests lie in arithmetic geometry, in particular <i>p</i>-adic Hodge theory, the <i>p</i>-adic Langlands program, Shimura varieties, geometric Sen theory, and the <i>p</i>-adic Simpson correspondence.</p>
+
+        <p>
+          My research interests lie in arithmetic geometry, in particular
+          <i>p</i>-adic Hodge theory, the <i>p</i>-adic Langlands program,
+          Shimura varieties, geometric Sen theory, and the
+          <i>p</i>-adic Simpson correspondence.
+        </p>
       </section>
+
+      <!-- Publications and preprints -->
       <section id="papers">
         <h2>Publications and Preprints</h2>
-        <!-- To add a paper, copy one of the list items below and update its details. -->
-        <ol class="papers">
+
+        <ul class="papers">
+
           <li class="paper">
-            <span class="year">2026</span>
-            <div>
-              <div class="paper-title"><a href="https://arxiv.org/abs/2609.08287">On the Surjectivity of the Geometric Sen Map of Perfectoid Torsors</a></div>
-              <div class="authors">with Jiahong Yu · Preprint</div>
-              <div class="paper-links"><a href="https://arxiv.org/abs/2609.08287">arXiv:2609.08287</a><a href="https://arxiv.org/pdf/2609.08287">PDF</a></div>
+            <div class="paper-title">
+              <a href="https://arxiv.org/abs/2609.08287">
+                On the Surjectivity of the Geometric Sen Map of Perfectoid Torsors
+              </a>
+            </div>
+
+            <div class="authors">
+              with Jiahong Yu · Preprint, 2026
+            </div>
+
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2609.08287">arXiv:2609.08287</a>
+              <a href="https://arxiv.org/pdf/2609.08287">PDF</a>
             </div>
           </li>
+
           <li class="paper">
-            <span class="year">2025</span>
-            <div>
-              <div class="paper-title"><a href="https://arxiv.org/abs/2505.10290">Locally analytic vectors in the completed cohomology of unitary Shimura curves</a></div>
-              <div class="authors">with Benchao Su · Preprint</div>
-              <div class="paper-links"><a href="https://arxiv.org/abs/2505.10290">arXiv:2505.10290</a><a href="https://arxiv.org/pdf/2505.10290">PDF</a></div>
+            <div class="paper-title">
+              <a href="https://arxiv.org/abs/2505.10290">
+                Locally analytic vectors in the completed cohomology of unitary Shimura curves
+              </a>
+            </div>
+
+            <div class="authors">
+              with Benchao Su · Preprint, 2025
+            </div>
+
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2505.10290">arXiv:2505.10290</a>
+              <a href="https://arxiv.org/pdf/2505.10290">PDF</a>
             </div>
           </li>
-        </ol>
+
+        </ul>
       </section>
-      <!-- Add sections for Talks, Notes or CV here when ready. -->
-      <section id="contact">
-        <h2>Contact</h2>
-        <address class="contact">
-          Institut für Algebra, Zahlentheorie und Diskrete Mathematik<br>
-          Leibniz University Hannover, Germany<br>
-          Email: <a href="mailto:qiu@math.uni-hannover.de">qiu@math.uni-hannover.de</a>
-        </address>
-      </section>
+
     </main>
+
     <footer>© 2026 Tian Qiu</footer>
   </div>
 </body>
